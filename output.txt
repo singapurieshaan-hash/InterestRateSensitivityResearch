@@ -1,0 +1,21 @@
+﻿Stocks kept: 179 | Months: 120
+Yield level check (should be ~1 to 5): 2.68
+
+=== MAIN RESULT: growth stocks (top third by P/B) ===
+100bp rise in 10-yr yield -> -1.99 percentage-point change in monthly return (t = -4.2)
+Growth stocks in sample: 54
+
+=== Growth vs value ===
+growth: (np.float64(-1.99), np.float64(-4.2)) | value: (np.float64(1.08), np.float64(1.23))  (coef, t)
+
+=== Does sensitivity differ by characteristic? (top third vs bottom third) ===
+characteristic top third (coef, t) bottom third (coef, t)
+        mktcap      (-0.03, -0.08)         (-1.02, -1.53)
+           roe      (-0.52, -1.06)         (-1.09, -1.84)
+    rev_growth         (0.89, 1.5)         (-0.95, -1.52)
+            pb       (-1.99, -4.2)           (1.08, 1.23)
+
+=== Robustness (growth stocks) ===
+excluding 2020 and 2022: (np.float64(-1.93), np.float64(-3.66))
+2016-2020 only:          (np.float64(-3.17), np.float64(-4.17))
+2021-2025 only:          (np.float64(-1.52), np.float64(-2.03))
