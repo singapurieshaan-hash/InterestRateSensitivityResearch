@@ -61,7 +61,7 @@ Stocks must have at least 95% of the 120 months of history to be kept.
 
 ```bash
 pip install -r requirements.txt
-python rate_sensitivity.py
+python rate_sensitivity_easy.py
 ```
 
 The first run takes about 5-10 minutes, mostly downloading firm characteristics. These are cached in `chars.csv`, so reruns are fast. Delete `chars.csv` to refresh them.
@@ -69,10 +69,10 @@ The first run takes about 5-10 minutes, mostly downloading firm characteristics.
 To save the output:
 
 ```bash
-python rate_sensitivity.py > results/output.txt
+python rate_sensitivity_easy.py > output.txt
 ```
 
-You can edit the `stocks` list at the top of `rate_sensitivity.py` to use your own tickers.
+You can edit the `stocks` list at the top of `rate_sensitivity_easy.py` to use your own tickers.
 
 ---
 
