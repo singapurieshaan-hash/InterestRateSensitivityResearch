@@ -105,7 +105,3 @@ You can edit the `stocks` list at the top of `rate_sensitivity.py` to use your o
 | `chars.csv` | Cached firm characteristics used for the run (created by the script) |
 | `results/output.txt` | Saved console output |
 | `requirements.txt` | Python dependencies |
-
-## Author
-
-Eshaan Singapuri, B.S. Finance (Minor in Computer Science), San José State University
